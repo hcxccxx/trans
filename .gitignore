@@ -1,0 +1,33 @@
+# Build
+build/
+devel/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Object
+*.o
+*.a
+*.so
+
+# Executable
+bin/
+
+# Python cache
+__pycache__/
+
+# ROS
+install/
+
+# Backup
+*.swp
